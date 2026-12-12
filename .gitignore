@@ -1,0 +1,31 @@
+# ===== 构建产物 =====
+**/build/
+**/.gradle/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jar
+# Gradle 启动器必须随源码一起上传，否则别人无法编译
+!**/gradle/wrapper/gradle-wrapper.jar
+*.aar
+
+# ===== 本地/机器相关配置（含 sdk.dir、JDK 路径） =====
+**/local.properties
+
+# ===== IDE =====
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== 项目调试产物 =====
+debug/
+apk/
+*.log
+
+# ===== 操作系统 =====
+Thumbs.db
+ehthumbs.db
+.DS_Store

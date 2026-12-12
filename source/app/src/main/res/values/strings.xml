@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">虚拟打印</string>
+    <string name="app_version">v2.9.3 · 网页打印</string>
+    <string name="printer_name">虚拟打印（保存为文件）</string>
+    <string name="print_service_label">虚拟打印服务</string>
+    <string name="preview_title">打印预览</string>
+</resources>
